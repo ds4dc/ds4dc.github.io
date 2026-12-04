@@ -6,5 +6,5 @@ background: /assets/theme/images/chuttersnap-146799-unsplash.jpg
 permalink: /
 ---
 
-Data Skills for Digital Collections is a training course and collaboration event jointly run by the Forest Research Institute Malaysia and the Royal Botanic Gardens Kew. We are generously supported by the Alan Lennox Boyd Foundation.
+Data Skills for Digital Collections is a collaborative workshop event jointly run by the Forest Research Institute Malaysia and the Royal Botanic Gardens Kew. We are generously supported by the Alan Lennox Boyd Foundation.
 
